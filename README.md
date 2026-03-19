@@ -4,7 +4,7 @@
 ![Logo](https://cdn.cottle.cloud/GitHub/LittleLink/littlelink.gif)
 
 # LittleLink
-The DIY self-hosted LinkTree alternative. LittleLink has more than 100 branded button styles.
+The DIY self-hosted LinkTree alternative. LittleLink has more than 100 branded button styles.!!
 
 ---
 
